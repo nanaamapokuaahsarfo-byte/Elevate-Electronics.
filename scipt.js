@@ -29,7 +29,6 @@ cartButtons.forEach(button => {
   button.addEventListener("click", () => {
     cartCount++;
     updateCart();
-
     button.textContent = "Added ✓";
 
     setTimeout(() => {
@@ -42,7 +41,7 @@ cartButtons.forEach(button => {
 const contactForm = document.querySelector("#contact-form");
 const formMessage = document.querySelector("#form-message");
 
-if (contactForm) {
+if (contactForm && formMessage) {
   contactForm.addEventListener("submit", (event) => {
     event.preventDefault();
 
@@ -59,16 +58,5 @@ if (contactForm) {
       "Thank you, " + name + "! Your message has been prepared.";
 
     contactForm.reset();
-  });
-}
-const menuButton = document.querySelector(".menu-toggle");
-const navLinks = document.querySelector(".nav-links");
-
-if (menuButton && navLinks) {
-  menuButton.addEventListener("click", () => {
-    navLinks.classList.toggle("active");
-
-    const isOpen = navLinks.classList.contains("active");
-    menuButton.setAttribute("aria-expanded", isOpen);
   });
 }
