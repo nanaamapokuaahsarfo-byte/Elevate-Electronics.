@@ -61,3 +61,14 @@ if (contactForm) {
     contactForm.reset();
   });
 }
+const menuButton = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
+
+if (menuButton && navLinks) {
+  menuButton.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+
+    const isOpen = navLinks.classList.contains("active");
+    menuButton.setAttribute("aria-expanded", isOpen);
+  });
+}
