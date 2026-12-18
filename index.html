@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elevate Electronics - Shop quality phones, laptops and accessories.">
+  <title>Elevate Electronics | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+  <nav class="navbar">
+    <a href="index.html" class="logo">ELEVATE<span>.</span></a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation"
+      aria-expanded="false">☰</button>
+
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="products.html" class="cart-link">
+        Cart (<span class="cart-count">0</span>)
+      </a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">WELCOME TO ELEVATE ELECTRONICS</p>
+      <h1>Technology that takes you <span>higher.</span></h1>
+      <p>
+        Discover quality electronics, innovative gadgets
+        and everyday technology designed to make life easier.
+      </p>
+      <a href="products.html" class="btn">Explore Products →</a>
+    </div>
+
+    <div class="hero-image">
+      <img
+        src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1000"
+        alt="Modern electronic devices displayed in a store">
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <span>✦</span>
+      <h3>Quality Products</h3>
+      <p>Carefully selected electronics.</p>
+    </div>
+    <div class="feature">
+      <span>✓</span>
+      <h3>Reliable Service</h3>
+      <p>Friendly customer support.</p>
+    </div>
+    <div class="feature">
+      <span>↗</span>
+      <h3>Modern Technology</h3>
+      <p>Discover the latest gadgets.</p>
+    </div>
+  </section>
+
+  <section class="about section" id="about">
+    <div>
+      <p class="eyebrow">WHO WE ARE</p>
+      <h2>Making technology accessible to everyone.</h2>
+    </div>
+    <p>
+      Elevate Electronics is a modern electronics retail concept
+      focused on providing customers with quality devices,
+      useful accessories and a convenient shopping experience.
+      Our goal is to connect people with technology they can trust.
+    </p>
+  </section>
+
+  <section class="contact section" id="contact">
+    <p class="eyebrow">GET IN TOUCH</p>
+    <h2>Have a question?</h2>
+    <p>Send us a message and let us know how we can help.</p>
+
+    <form id="contact-form">
+      <label for="name">Your name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="email">Email address</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="5"
+        placeholder="Write your message..." required></textarea>
+
+      <button type="submit" class="btn">Send Message</button>
+      <p id="form-message" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <a href="index.html" class="logo">ELEVATE<span>.</span></a>
+  <p>© 2026 Elevate Electronics. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
